@@ -1,0 +1,50 @@
+{
+    "table": "restock_list",
+    "versions": [
+        {
+            "version": 1,
+            "file": "tables/restock_list/restock_list_v1.parquet",
+            "rows": 2,
+            "created": "2026-07-20T03:20:01.352676+00:00",
+            "schema": {
+                "Name": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Stock": "int64",
+                "Price": "int64",
+                "PriceTier": "str",
+                "Availability": "str"
+            }
+        },
+        {
+            "version": 2,
+            "file": "tables/restock_list/restock_list_v2.parquet",
+            "rows": 2,
+            "created": "2026-07-20T04:10:46.160712+00:00",
+            "schema": {
+                "Name": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Stock": "int64",
+                "Price": "int64",
+                "PriceTier": "str",
+                "Availability": "str"
+            }
+        },
+        {
+            "version": 3,
+            "file": "tables/restock_list/restock_list_v3.parquet",
+            "rows": 2,
+            "created": "2026-07-20T04:17:09.147616+00:00",
+            "schema": {
+                "Name": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Stock": "int64",
+                "Price": "int64",
+                "PriceTier": "str",
+                "Availability": "str"
+            }
+        }
+    ]
+}

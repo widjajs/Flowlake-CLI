@@ -1,0 +1,71 @@
+{
+    "table": "products_enriched",
+    "versions": [
+        {
+            "version": 1,
+            "file": "tables/products_enriched/products_enriched_v1.parquet",
+            "rows": 21,
+            "created": "2026-07-20T03:20:01.341752+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str",
+                "PriceTier": "str",
+                "StockLevel": "str"
+            }
+        },
+        {
+            "version": 2,
+            "file": "tables/products_enriched/products_enriched_v2.parquet",
+            "rows": 21,
+            "created": "2026-07-20T04:10:46.151107+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str",
+                "PriceTier": "str",
+                "StockLevel": "str"
+            }
+        },
+        {
+            "version": 3,
+            "file": "tables/products_enriched/products_enriched_v3.parquet",
+            "rows": 21,
+            "created": "2026-07-20T04:17:09.137377+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str",
+                "PriceTier": "str",
+                "StockLevel": "str"
+            }
+        }
+    ]
+}

@@ -2,8 +2,3 @@ venv/
 __pycache__/
 *.pyc
 .DS_Store
-
-# pipeline output is derived data — regenerate it by running the pipeline.
-# products is the seed table the examples read from, so it stays tracked.
-tables/*
-!tables/products/

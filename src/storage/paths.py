@@ -13,3 +13,7 @@ def version_file(table: str, version: int) -> Path:
 # a table's manifest file
 def manifest_file(table: str) -> Path:
     return table_dir(table) / "manifest.json"
+
+# log for pipeline runs; one JSON object per line, appended as steps finish
+def lineage_file() -> Path:
+    return TABLES_ROOT / "lineage.jsonl"

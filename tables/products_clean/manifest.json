@@ -1,0 +1,105 @@
+{
+    "table": "products_clean",
+    "versions": [
+        {
+            "version": 1,
+            "file": "tables/products_clean/products_clean_v1.parquet",
+            "rows": 21,
+            "created": "2026-07-20T02:04:32.178184+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str"
+            }
+        },
+        {
+            "version": 2,
+            "file": "tables/products_clean/products_clean_v2.parquet",
+            "rows": 21,
+            "created": "2026-07-20T02:04:57.027829+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str"
+            }
+        },
+        {
+            "version": 3,
+            "file": "tables/products_clean/products_clean_v3.parquet",
+            "rows": 21,
+            "created": "2026-07-20T03:20:01.331392+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str"
+            }
+        },
+        {
+            "version": 4,
+            "file": "tables/products_clean/products_clean_v4.parquet",
+            "rows": 21,
+            "created": "2026-07-20T04:10:46.140386+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str"
+            }
+        },
+        {
+            "version": 5,
+            "file": "tables/products_clean/products_clean_v5.parquet",
+            "rows": 21,
+            "created": "2026-07-20T04:17:09.125722+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str"
+            }
+        }
+    ]
+}
