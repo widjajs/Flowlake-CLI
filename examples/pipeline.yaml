@@ -1,0 +1,19 @@
+# script paths are relative to this file, not to where you run the command
+steps:
+  - name: restock
+    input: products_enriched
+    script: restock_list.py
+    function: restock
+    output: restock_list
+
+  - name: clean
+    input: products
+    script: clean_products.py
+    function: clean
+    output: products_clean
+
+  - name: enrich
+    input: products_clean
+    script: enrich_products.py
+    function: enrich
+    output: products_enriched

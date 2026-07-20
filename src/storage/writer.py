@@ -34,17 +34,21 @@ def _schema_matches(table, schema_new) -> bool:
 # Writing
 # ===============================================================
 
-# write a CSV as the table's next version, unless the schema drifted and
-# --override wasn't passed; a refused write creates no version or file
-def to_parquet(src_path, table, override=False):
-    df_new = pd.read_csv(src_path)
-
-    if not override and not _schema_matches(table, manifest.schema_of(df_new)):
-        return
+# write a DataFrame as the table's next version, unless the schema drifted
+# and override wasn't passed; a refused write creates no version or file.
+# returns the new version number, or None if the write was refused
+def from_frame(df, table, override=False):
+    if not override and not _schema_matches(table, manifest.schema_of(df)):
+        return None
 
     cur_manifest = manifest.load(table)
     n = manifest.next_version(table, cur_manifest)
-    manifest.append_version(table, cur_manifest, n, df_new)
+    manifest.append_version(table, cur_manifest, n, df)
 
     dest_path = paths.version_file(table, n)
-    df_new.to_parquet(dest_path)
+    df.to_parquet(dest_path)
+    return n
+
+# write a CSV as the table's next version
+def to_parquet(src_path, table, override=False):
+    return from_frame(pd.read_csv(src_path), table, override)

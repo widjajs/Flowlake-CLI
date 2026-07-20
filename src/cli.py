@@ -1,5 +1,6 @@
 import typer
 from src.storage import writer, manifest, reader
+from src.pipeline import executor
 from pathlib import Path
 
 app = typer.Typer()
@@ -10,18 +11,15 @@ app = typer.Typer()
 
 # write one or more CSVs as new versions of a table
 @app.command()
-def write(args: list[str] = typer.Argument(
+def write(table: str = typer.Argument(..., help="Destination table to write into."),
+          srcs: list[Path] = typer.Argument(
               ...,
-              metavar="TABLE SRC...",
-              help="Destination table, followed by one or more CSV paths to write into it."),
+              metavar="SRC...",
+              exists=True, dir_okay=False, readable=True,
+              help="One or more CSV paths to write as new versions."),
           override: bool = typer.Option(False, "--override", help="Override schema enforcement checks")):
-    dest_table = args[0]
-    for i, src_path in enumerate(args[1::]):
-        src_path = Path(src_path)
-        if src_path.is_file():
-            writer.to_parquet(src_path, dest_table, override)
-        else:
-            print(f"Invalid path provided: {src_path}")
+    for src_path in srcs:
+        writer.to_parquet(src_path, table, override)
 
 # show a table's version history
 @app.command()
@@ -47,6 +45,11 @@ def diff(
     limit: int = typer.Option(10, "--limit", help="Max rows to show per side with --detailed."),
 ):
     reader.print_diff(table, version_1, version_2, detailed=detailed, limit=limit)
+
+@app.command()
+def run(yaml_file: str):
+    executor.execute(yaml_file)
+
 
 if __name__ == "__main__":
     app()
