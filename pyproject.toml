@@ -1,0 +1,20 @@
+[project]
+name = "flowlake"
+version = "0.1.0"
+dependencies = [
+    "typer",
+    "pandas",
+    "pyarrow",
+    "rich",
+    "pyyaml",
+]
+
+[tool.setuptools]
+packages = ["src"]
+
+[project.scripts]
+flowlake = "src.cli:app"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"

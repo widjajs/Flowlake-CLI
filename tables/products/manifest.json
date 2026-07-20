@@ -1,0 +1,132 @@
+{
+    "table": "products",
+    "versions": [
+        {
+            "version": 1,
+            "file": "tables/products/products_v1.parquet",
+            "rows": 19,
+            "created": "2026-07-19T22:35:49.622028+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str",
+                "Internal ID": "int64"
+            }
+        },
+        {
+            "version": 2,
+            "file": "tables/products/products_v2.parquet",
+            "rows": 19,
+            "created": "2026-07-19T22:35:51.182849+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str",
+                "Internal ID": "int64"
+            }
+        },
+        {
+            "version": 3,
+            "file": "tables/products/products_v3.parquet",
+            "rows": 21,
+            "created": "2026-07-19T22:36:13.581358+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str",
+                "Internal ID": "int64"
+            }
+        },
+        {
+            "version": 4,
+            "file": "tables/products/products_v4.parquet",
+            "rows": 21,
+            "created": "2026-07-19T22:57:42.157855+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str",
+                "Internal ID": "int64"
+            }
+        },
+        {
+            "version": 6,
+            "file": "tables/products/products_v6.parquet",
+            "rows": 21,
+            "created": "2026-07-19T23:53:47.522081+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str",
+                "Internal ID": "int64",
+                "Influencer": "float64"
+            }
+        },
+        {
+            "version": 7,
+            "file": "tables/products/products_v7.parquet",
+            "rows": 21,
+            "created": "2026-07-19T23:54:25.643006+00:00",
+            "schema": {
+                "Index": "int64",
+                "Name": "str",
+                "Description": "str",
+                "Brand": "str",
+                "Category": "str",
+                "Price": "int64",
+                "Currency": "str",
+                "Stock": "int64",
+                "EAN": "int64",
+                "Color": "str",
+                "Size": "str",
+                "Availability": "str",
+                "Internal ID": "int64"
+            }
+        }
+    ]
+}
