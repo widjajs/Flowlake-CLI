@@ -1,6 +1,7 @@
 import typer
 from src.storage import writer, manifest, reader
 from src.pipeline import executor
+from src.pipeline import graph as graph_view
 from src.lineage import lineage
 from pathlib import Path
 
@@ -73,6 +74,11 @@ def run(
         help="Skip steps that already succeeded and start from the one that failed."),
 ):
     executor.execute(yaml_file, resume=resume)
+
+# render a pipeline's shape: which tables flow through which steps
+@app.command()
+def graph(yaml_file: str):
+    graph_view.render(yaml_file)
 
 # trace a table version back to the source it came from
 @app.command("lineage")

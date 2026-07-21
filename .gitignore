@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .DS_Store
 .flowlake/run_state.json
+build/
+dist/
+*.egg-info/

@@ -1,6 +1,7 @@
 [project]
 name = "flowlake"
 version = "0.1.0"
+requires-python = ">=3.10"
 dependencies = [
     "typer",
     "pandas",
@@ -9,8 +10,11 @@ dependencies = [
     "pyyaml",
 ]
 
-[tool.setuptools]
-packages = ["src"]
+# include the src package and all of its subpackages (src.pipeline,
+# src.storage, src.lineage); listing only "src" ships the top level alone and
+# breaks an installed wheel
+[tool.setuptools.packages.find]
+include = ["src", "src.*"]
 
 [project.scripts]
 flowlake = "src.cli:app"
