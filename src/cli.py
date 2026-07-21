@@ -66,8 +66,13 @@ def diff(
     reader.print_diff(table, _version(version_1), _version(version_2), detailed=detailed, limit=limit)
 
 @app.command()
-def run(yaml_file: str):
-    executor.execute(yaml_file)
+def run(
+    yaml_file: str,
+    resume: bool = typer.Option(
+        False, "--resume",
+        help="Skip steps that already succeeded and start from the one that failed."),
+):
+    executor.execute(yaml_file, resume=resume)
 
 # trace a table version back to the source it came from
 @app.command("lineage")
